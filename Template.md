@@ -1,7 +1,7 @@
 # Concept Name
-<BR>
+
 [Back to summary](https://github.com/surfriderfoundationeurope/plasticorigins-ops-db/wiki/Data)
-<BR>
+
 ## Ownership
 ###  Business domains
 Business domains resemble sets of interrelated use cases. <BR>
