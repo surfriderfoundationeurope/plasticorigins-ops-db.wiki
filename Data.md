@@ -11,6 +11,8 @@ It captures the data owner and data steward for each term but also the data qual
 * [Campaign](https://github.com/surfriderfoundationeurope/plasticorigins-ops-db/wiki/Campaign)
 * [River](https://github.com/surfriderfoundationeurope/plasticorigins-ops-db/wiki/River)
 * [User](https://github.com/surfriderfoundationeurope/plasticorigins-ops-db/wiki/User)
+
+If you want to add a concept, please use the following template
 * [Template](https://github.com/surfriderfoundationeurope/plasticorigins-ops-db/wiki/Template)
 
 # Dictionary
